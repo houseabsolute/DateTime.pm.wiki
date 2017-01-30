@@ -1,6 +1,6 @@
--   [Modules]
--   [Math Problems]
--   [FAQ]
--   [Developers]
--   [Mailing List]
--   [Resources]
+* (Modules)
+* (Math Problems)
+* (FAQ)
+* (Developers)
+* (Mailing List)
+* (Resources)

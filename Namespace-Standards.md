@@ -8,10 +8,7 @@ first. Please do not create a new 2nd tier namespace without first
 seeking approval from the list. Unless specifically noted as open most
 2nd tier namespaces should not be used for new modules. Authors
 
-All DateTime authors are encouraged to:
-
-1.  consult the <datetime@perl.org> mailing list before uploading
-    any module.
+All DateTime authors are encouraged to consult the <datetime@perl.org> mailing list before uploading any modules that start with `DateTime::`.
 
 ## The Namespaces
 

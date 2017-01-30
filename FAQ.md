@@ -1,11 +1,11 @@
-[FAQ: Project Administrivia](FAQ: Project Administrivia)
+[Project Administrivia](Project Administrivia)
 
 -   Introduction
 -   Searching the DateTime archives
 -   Why use DateTime?
 -   Where is calendar X?
 
-[FAQ: Basic Usage](FAQ: Basic Usage)
+[Basic Usage](Basic Usage)
 
 -   How do I use DateTime?
 -   How do I make a DateTime object?
@@ -19,7 +19,7 @@
 -   How do I parse multiple formats at once?
 -   How do I make a DateTime from a string?
 
-[FAQ: Time Zones](FAQ: Time Zones)
+[Time Zones](Time Zones)
 
 -   What is the floating time zone?
 -   If I know my local time, how do I determine the local time in
@@ -27,7 +27,7 @@
 -   How do I change the time zone without changing the local time?
 -   Why doesn't DateTime accept the EST time zone?
 
-[FAQ: Date Time Formats](FAQ: Date Time Formats)
+[Date Time Formats](Date Time Formats)
 
 -   How Do I Convert between Epoch Times and DateTime Objects?
 -   How Do I Convert between Times from the Perl Builtin Functionality
@@ -40,7 +40,7 @@
 -   How Do I Convert between Date::Manip and DateTime Objects?
 -   How Do I Convert between Date::Calc Times and DateTime Objects?
 
-[FAQ: Durations Sets Spans](FAQ: Durations Sets Spans)
+[Durations Sets Spans](Durations Sets Spans)
 
 -   What is a DateTime::Duration?
 -   What are the three end*of*month modes in DateTime::Duration?
@@ -51,7 +51,7 @@
 -   What are DateTime::Span objects?
 -   What are DateTime::SpanSet objects?
 
-[FAQ: Sample Calculations](FAQ: Sample Calculations)
+[Sample Calculations](Sample Calculations)
 
 -   How do I check whether a given date lies within a certain range of
     days?
@@ -76,7 +76,7 @@
     two times?
 -   How do I find yesterday's Date?
 
-[FAQ: Miscellaneous](FAQ: Miscellaneous)
+[Miscellaneous](Miscellaneous)
 
 -   How do I do business week calculations?
 -   How do I localize dates?

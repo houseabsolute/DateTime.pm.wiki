@@ -28,7 +28,7 @@ The old list ...
 ### General Formatting/Parsing
 
 -   [DateTime::Format::CLDR](http://search.cpan.org/dist/DateTime-Format-CLDR/)
-    (MaroÃ…Â¡ KollÃƒÂ¡r) - parse and format CLDR time patterns
+    (Maroš Kollár) - parse and format CLDR time patterns
 -   [DateTime::Format::Duration](http://search.cpan.org/dist/DateTime-Format-Duration/)
     (Rick Measham) - format and parse durations with strftime/strptime
     style patterns.
@@ -66,13 +66,13 @@ The old list ...
 ### Database Formatting/Parsing
 
 -   [DateTime::Format::DBI](http://search.cpan.org/dist/DateTime-Format-DBI/)
-    (Claus FÃƒÂ¤rber) - given a DBI handle, picks the appropriate
+    (Claus Färber) - given a DBI handle, picks the appropriate
     formatting module for the handle.
 -   [DateTime::Format::MySQL](http://search.cpan.org/dist/DateTime-Format-MySQL/)
     (Dave Rolsky) - parses and formats dates in the formats output
     by MySQL.
 -   [DateTime::Format::Pg](http://search.cpan.org/dist/DateTime-Format-Pg/)
-    (Claus FÃƒÂ¤rber) - parses and formats dates, times, and intervals
+    (Claus Färber) - parses and formats dates, times, and intervals
     in the formats output by Postgres.
 
 ### Compatibility Formatting/Parsing

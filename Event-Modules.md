@@ -1,5 +1,3 @@
-## DateTime::Event Module Guidelines
-
 A module belongs under the DateTime::Event namespace if it calculates
 occurrences of events, such as holidays, eclipses, asteroids smashing
 into the earth and rendering it a lifeless hell, etc.

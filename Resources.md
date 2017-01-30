@@ -40,7 +40,7 @@ website](http://emr.cs.iit.edu/home/reingold/calendar-book/second-edition/).
 -   [About Daylight Saving
     Time](http://webexhibits.org/daylightsaving/) - a comprehensive
     history and explanation of the Daylight Saving Time system.
--   [What is Universal Time?](http://aa.usno.navy.mil/faq/docs/UT.html)-
+-   [Universal Time on Wikipedia](https://en.wikipedia.org/wiki/Universal_Time -
     An explanation of what Universal Time is.
 -   [The Best of Dates, the Worst of
     Dates](http://www.exit109.com/~ghealton/y2k/yrexamples.html) - This

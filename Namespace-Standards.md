@@ -47,11 +47,11 @@ This is an open namespace.
 Conceding that all calendars are merely imperfect human works is a
 requirement before placing your module here.
 
-"Weighing in late, but I just don't buy the idea that a "fictional"
+"Weighing in late, but I just don't buy the idea that a 'fictional'
 calendar is any more fictional than, say, the Discordian or Napoleonic
 calendar. All calendars are the creation of some human - they are all
 artificial in some respect. Squirreling these away in some other name
-space seems even more artificial." ÃƒÂ¢Ã‚Â€Ã‚Â“Rich Bowen
+space seems even more artificial." - Rich Bowen
 
 This is somewhat of an unusual namespace. It is intended for modules
 implementing calendars from fictional works. This namespace is exempted

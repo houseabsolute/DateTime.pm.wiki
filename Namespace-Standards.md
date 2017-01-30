@@ -12,7 +12,8 @@ All DateTime authors are encouraged to:
 
 1.  consult the <datetime@perl.org> mailing list before uploading
     any module.
-2.  register their module's namespace with PAUSE. The Namespaces
+
+## The Namespaces
 
 Currently there are 18 official 2nd tier namespaces in the DateTime
 Suite.

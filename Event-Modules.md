@@ -7,7 +7,7 @@ into the earth and rendering it a lifeless hell, etc.
 Modules that calculate events should return results using the same
 class, time zone and locale as the argument:
 
-    \$dt2 = \$eclipse-&gt;next( \$dt1 );
+    $dt2 = $eclipse->next($dt1);
 
 The easiest way to implement this is to calculate a DateTime::Duration, and then return datetime argument + duration, but make sure not to modify the datetime object given to this method. Using the clone() method makes this easier.
 

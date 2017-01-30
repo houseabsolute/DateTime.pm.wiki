@@ -40,7 +40,7 @@
 -   How Do I Convert between Date::Manip and DateTime Objects?
 -   How Do I Convert between Date::Calc Times and DateTime Objects?
 
-[Durations Sets Spans](Durations Sets Spans)
+[Durations, Sets, & Spans](Durations, Sets, & Spans)
 
 -   What is a DateTime::Duration?
 -   What are the three end*of*month modes in DateTime::Duration?

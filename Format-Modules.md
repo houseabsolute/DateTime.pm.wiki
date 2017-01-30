@@ -18,15 +18,16 @@ Given a string, this method should return a new DateTime.pm object.
 Given a DateTime.pm object, this method should return a string.
 
 The module may also implement additional methods, such as
-parse*date()/format*date() or parse*duration()/format*duration(),
+parse_date()/format_date() or parse_duration()/format_duration(),
 depending on what the format can be used to represent.
 
 For simple formats, these methods can be class methods. If multiple
 parameters are required, then the methods should accept named
 parameters, so that they look something like this:
 
-DateTime::Format::Foo-&gt;parse\_datetime( datetime =&gt; '...', param
-=&gt; 'foo', ... ); If the parameters are complex enough, it may be
+    DateTime::Format::Foo->parse_datetime( datetime => '...', param => 'foo', ... );
+
+If the parameters are complex enough, it may be
 better to simply require that the user the user create a new object
 encapsulating various parameters and then call methods on it. TIME ZONES
 

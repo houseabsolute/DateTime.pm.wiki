@@ -42,12 +42,12 @@ Advantages:
     other calendars) supports dates far into the past and future to
     nanosecond accuracy.
 -   DateTime uses the Olson Time Zone database
-    ([http://www.twinsun.com/tz/tz-link.htm) to support accurate time
+    (<http://www.twinsun.com/tz/tz-link.htm> to support accurate time
     zone handling for all time zones in
-    the world.](http://www.twinsun.com/tz/tz-link.htm)
+    the world.
 -   DateTime supports UTC (see
-    [http://aa.usno.navy.mil/faq/docs/UT.html) including
-    leap seconds.](http://aa.usno.navy.mil/faq/docs/UT.html)
+    <http://aa.usno.navy.mil/faq/docs/UT.html> including
+    leap seconds.
 -   Powerful family of packages for defining Sets, Spans, Durations and
     so on. (DateTime::Set, DateTime::Span, DateTime::Duration).
 -   Growing collection of input and output filters to common formats, a

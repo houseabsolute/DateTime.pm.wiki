@@ -1,23 +1,9 @@
--   [DateTime Project Modules](#DateTime_Project_Modules_-0)
-    -   [Base Modules](#Base_Modules_-1)
-    -   [Formatting and Parsing
-        Modules](#Formatting_and_Parsing_Modules_-2)
-    -   [Calendar Modules](#Calendar_Modules_-3)
-    -   [Event Modules](#Event_Modules_-4)
-    -   [Business/Fiscal](#BusinessFiscal_-5)
-    -   [Other Modules](#Other_Modules_-6)
--   [Friendly Modules](#Friendly_Modules_-7)
--   [Confusing Modules](#Confusing_Modules_-8)
--   [Astronomical Calendar Related Modules](#Astronomical_Calendar_Related_Modules_-9)
-
-### DateTime Project Modules
-
 This list is pretty out of date at the moment. For a more complete list,
 trying [Searching CPAN for "datetime"](http://search.cpan.org/search?query=datetime&mode=dist).
 
 The old list ...
 
-#### Base Modules
+## Base Modules
 
 -   [DateTime.pm](http://search.cpan.org/dist/DateTime/) (Dave Rolsky
     and others) - a base datetime object representing the
@@ -37,9 +23,9 @@ The old list ...
     (Flavio Glock) - a class for representing incomplete datetime
     objects, where not all of the elements of the datetime are known.
 
-#### Formatting and Parsing Modules
+## Formatting and Parsing Modules
 
-##### General Formatting/Parsing
+### General Formatting/Parsing
 
 -   [DateTime::Format::CLDR](http://search.cpan.org/dist/DateTime-Format-CLDR/)
     (MaroÃ…Â¡ KollÃƒÂ¡r) - parse and format CLDR time patterns
@@ -77,7 +63,7 @@ The old list ...
     (Jim Garvin) - parses and formats the "Windows File Time"
     hex strings.
 
-##### Database Formatting/Parsing
+### Database Formatting/Parsing
 
 -   [DateTime::Format::DBI](http://search.cpan.org/dist/DateTime-Format-DBI/)
     (Claus FÃƒÂ¤rber) - given a DBI handle, picks the appropriate
@@ -89,7 +75,7 @@ The old list ...
     (Claus FÃƒÂ¤rber) - parses and formats dates, times, and intervals
     in the formats output by Postgres.
 
-##### Compatibility Formatting/Parsing
+### Compatibility Formatting/Parsing
 
 -   [DateTime::Format::DateManip](http://search.cpan.org/dist/DateTime-Format-DateManip/)
     (Ben Bennett) - translates
@@ -100,7 +86,7 @@ The old list ...
     [Date::Parse](http://search.cpan.org/dist/Date-Parse/) parseable
     strings into DateTime objects.
 
-##### Fun Formatting/Parsing
+### Fun Formatting/Parsing
 
 -   [DateTime::Format::Baby](http://search.cpan.org/dist/DateTime-Format-Baby/)
     (Rick Measham, adapted from code by Abigail) - formats datetimes
@@ -114,13 +100,13 @@ The old list ...
     (Eugene van der Pijll) - formats dates using the Roman style. What
     have the Romans ever done for us?
 
-##### Formatting/Parsing Framework
+### Formatting/Parsing Framework
 
 -   [DateTime::Format::Builder](http://search.cpan.org/dist/DateTime-Format-Builder/)
     (Iain Truskett) - support code for creating DateTime::Format modules
     or one-off parser objects.
 
-#### Calendar Modules
+## Calendar Modules
 
 -   [DateTime::Calendar::Chinese](http://search.cpan.org/dist/DateTime-Calendar-Chinese/)
     (Daisuke Maki) - the Chinese calendar.
@@ -154,7 +140,7 @@ The old list ...
 -   [DateTime::Fiction::JRRTolkien::Shire](http://search.cpan.org/dist/DateTime-Fiction-JRRTolkien-Shire/)
     (Tom Braun) - the calendar used by those nasty hobbitses.
 
-#### Event Modules
+## Event Modules
 
 -   [DateTime::Event::Cron](http://search.cpan.org/dist/DateTime-Event-Cron/)
     (Matt Sisk) - generates recurrences from cron lines/files.
@@ -177,7 +163,7 @@ The old list ...
 -   [DateTime::Event::Zodiac](http://search.cpan.org/dist/DateTime-Event-Zodiac/)
     (Maros Kollar) - calculates (astronomically correct) zodiac signs
 
-#### Business/Fiscal
+## Business/Fiscal
 
 -   [DateTime::Fiscal::Retail454](http://search.cpan.org/dist/DateTime-Fiscal-Retail454/)
     (Jim Bacon) - Provides methods to implement and manipulate 4-5-4
@@ -186,7 +172,7 @@ The old list ...
     (Jesse Shy) - provides calculations for things like "quarter of the
     fiscal year".
 
-#### Other Modules
+## Other Modules
 
 -   [DateTime::Functions](http://search.cpan.org/dist/DateTime-Functions/)
     (Autrijus Tang) - a procedural interface for DateTime constructors.

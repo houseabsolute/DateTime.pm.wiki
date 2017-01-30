@@ -1,5 +1,3 @@
-## DateTime::Calendar Module Guidelines
-
 A module belongs under the DateTime::Calendar namespace if it implements
 a calendar, such as the Julian calendar, Chinese calendar, Islamic
 calendar, etc. For reference, the DateTime.pm module implements the

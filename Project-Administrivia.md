@@ -4,7 +4,7 @@ This FAQ covers the Perl
 [DateTime](http://search.cpan.org/dist/DateTime/) modules (see
 <http://datetime.perl.org/> for more information). The goal of this FAQ
 is not to cover date and time issues in general, but just the usage of
-the DateTime family of modules.](http://datetime.perl.org/)
+the DateTime family of modules.
 
 This FAQ is still a work in progress, so there are various items listed
 as TODO.

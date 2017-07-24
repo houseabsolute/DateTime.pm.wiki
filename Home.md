@@ -6,5 +6,5 @@
     * [[Event Modules|Event Modules]]
     * [[Format Modules|Format Modules]]
 * [[DateTime Family Modules|Modules]]
-* [[Mailing List|Mailing List]]
+* [Mailing List](https://lists.perl.org/list/datetime.html)
 * [[Resources|Resources]]

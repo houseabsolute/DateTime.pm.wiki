@@ -109,91 +109,13 @@ will not work.
 
 For example:
 
-April 1998
-
-Mon
-
-Tue
-
-Wed
-
-Thu
-
-Fri
-
-Sat
-
-Sun
-
-1
-
-2
-
-3
-
-4
-
-5
-
-= week \#1
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-= week \#2
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-= week \#3
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-= week \#4
-
-27
-
-28
-
-29
-
-30
-
-= week \#5
+            April 1998
+    Mon Tue Wed Thu Fri Sat Sun
+              1   2   3   4   5  =  week #1
+      6   7   8   9  10  11  12  =  week #2
+     13  14  15  16  17  18  19  =  week #3
+     20  21  22  23  24  25  26  =  week #4
+     27  28  29  30              =  week #5
 
 Note that this is different from the ISO8601 definition of "weeks of the
 month". The ISO definition says that the first week containing a

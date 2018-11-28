@@ -69,10 +69,10 @@ The old list ...
     (Claus Färber) - given a DBI handle, picks the appropriate
     formatting module for the handle.
 -   [DateTime::Format::MySQL](http://search.cpan.org/dist/DateTime-Format-MySQL/)
-    (Dave Rolsky) - parses and formats dates in the formats output
+    (Dave Rolsky and Mike Wisener) - parses and formats dates in the formats output
     by MySQL.
 -   [DateTime::Format::Pg](http://search.cpan.org/dist/DateTime-Format-Pg/)
-    (Claus Färber) - parses and formats dates, times, and intervals
+    (Claus Färber and Daisuke Maki) - parses and formats dates, times, and intervals
     in the formats output by Postgres.
 
 ### Compatibility Formatting/Parsing
@@ -89,7 +89,7 @@ The old list ...
 ### Fun Formatting/Parsing
 
 -   [DateTime::Format::Baby](http://search.cpan.org/dist/DateTime-Format-Baby/)
-    (Rick Measham, adapted from code by Abigail) - formats datetimes
+    (Rick Measham and Jean Forget, adapted from code by Abigail) - formats datetimes
     for babies.
 -   [DateTime::Format::Bork](http://search.cpan.org/dist/DateTime-Format-Bork/)
     (Joshua Hoblitt) - formats datetimes for that guy from The
@@ -97,13 +97,13 @@ The old list ...
 -   [DateTime::Format::IBeat](http://search.cpan.org/dist/DateTime-Format-IBeat/)
     (Iain Truskett) - parses and formats ".beat" times.
 -   [DateTime::Format::Roman](http://search.cpan.org/dist/DateTime-Format-Roman/)
-    (Eugene van der Pijll) - formats dates using the Roman style. What
+    (Eugene van der Pijll and Dave Rolsky) - formats dates using the Roman style. What
     have the Romans ever done for us?
 
 ### Formatting/Parsing Framework
 
 -   [DateTime::Format::Builder](http://search.cpan.org/dist/DateTime-Format-Builder/)
-    (Iain Truskett) - support code for creating DateTime::Format modules
+    (Iain Truskett and Dave Rolsky) - support code for creating DateTime::Format modules
     or one-off parser objects.
 
 ## Calendar Modules
@@ -111,7 +111,7 @@ The old list ...
 -   [DateTime::Calendar::Chinese](http://search.cpan.org/dist/DateTime-Calendar-Chinese/)
     (Daisuke Maki) - the Chinese calendar.
 -   [DateTime::Calendar::Christian](http://search.cpan.org/dist/DateTime-Calendar-Christian/)
-    (Eugene van der Pijll) - the combined Julian/Gregorian calendar. The
+    (Eugene van der Pijll and Tom Wyant) - the combined Julian/Gregorian calendar. The
     reform date is user-settable, so it is capable of representing the
     historical Western calendar for any location.
 -   [DateTime::Calendar::Coptic](http://search.cpan.org/dist/DateTime-Calendar-Coptic/)
@@ -122,7 +122,7 @@ The old list ...
 -   [DateTime::Calendar::FrenchRevolutionary](http://search.cpan.org/dist/DateTime-Calendar-FrenchRevolutionary/)
     (Jean Forget) - the French Revolutionary calendar.
 -   [DateTime::Calendar::Hebrew](http://search.cpan.org/dist/DateTime-Calendar-Hebrew/)
-    (Steven Weinberger) - the Hebrew calendar.
+    (Steven Weinberger and Raphael Mankin) - the Hebrew calendar.
 -   [DateTime::Calendar::Hijri](http://search.cpan.org/dist/DateTime-Calendar-Hijri/)
     (Eugene van der Pijll) - a thin wrapper around
     [Date::Hijri](http://search.cpan.org/dist/Date-Hijri/). Discussion
@@ -135,10 +135,10 @@ The old list ...
 -   [DateTime::Calendar::Mayan](http://search.cpan.org/dist/DateTime-Calendar-Mayan/)
     (Joshua Hoblitt) - the Mayan Long Count calendar.
 -   [DateTime::Calendar::Pataphysical](http://search.cpan.org/dist/DateTime-Calendar-Pataphysical/)
-    (Eugene van der Pijll) - the Pataphysical calendar, an artificial
+    (Eugene van der Pijll and Philippe Bruhat (BooK)) - the Pataphysical calendar, an artificial
     calendar that has 13 months of 29 days each.
 -   [DateTime::Fiction::JRRTolkien::Shire](http://search.cpan.org/dist/DateTime-Fiction-JRRTolkien-Shire/)
-    (Tom Braun) - the calendar used by those nasty hobbitses.
+    (Tom Braun and Tom Wyant) - the calendar used by those nasty hobbitses.
 
 ## Event Modules
 

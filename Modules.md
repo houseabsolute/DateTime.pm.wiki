@@ -145,7 +145,7 @@ The old list ...
 -   [DateTime::Event::Cron](http://search.cpan.org/dist/DateTime-Event-Cron/)
     (Matt Sisk) - generates recurrences from cron lines/files.
 -   [DateTime::Event::Easter](http://search.cpan.org/dist/DateTime-Event-Easter/)
-    (Rick Measham) - calculates Easter events (Easter Sunday, Palm
+    (Rick Measham and Jean Forget) - calculates Easter events (Easter Sunday, Palm
     Thursday, etc.) for both Western churches and the Eastern
     Orthodox church.
 -   [DateTime::Event::ICal](http://search.cpan.org/dist/DateTime-Event-ICal/)
@@ -158,7 +158,7 @@ The old list ...
     (Flavio Glock) - a convenient interface for generating sets to
     represent various types of recurrences, such as monthly, daily, etc.
 -   [DateTime::Event::Sunrise](http://search.cpan.org/dist/DateTime-Event-Sunrise/)
-    (Ron Hill) - calculates sunrise and sunset for places around
+    (Ron Hill and Jean Forget) - calculates sunrise and sunset for places around
     the world.
 -   [DateTime::Event::Zodiac](http://search.cpan.org/dist/DateTime-Event-Zodiac/)
     (Maros Kollar) - calculates (astronomically correct) zodiac signs
@@ -175,7 +175,7 @@ The old list ...
 ## Other Modules
 
 -   [DateTime::Functions](http://search.cpan.org/dist/DateTime-Functions/)
-    (Autrijus Tang) - a procedural interface for DateTime constructors.
+    (Autrijus Tang and Neil Bowers) - a procedural interface for DateTime constructors.
 -   [DateTime::HiRes](http://search.cpan.org/dist/DateTime-HiRes/)
     (Joshua Hoblitt) - provides a single method,
     DateTime::HiRes-&gt;now(), that uses Time::HiRes::time() to get the
@@ -189,7 +189,7 @@ The old list ...
     to time zones. This functionality may be integrated into
     DateTime::TimeZone in the future.
 -   [DateTime::TimeZone::LMT](http://search.cpan.org/dist/DateTime-TimeZone-LMT/)
-    (Rick Measham) - a time zone class for local mean time offsets.
+    (Rick Measham and Jean Forget) - a time zone class for local mean time offsets.
 -   [DateTime::TimeZone::TAI](http://search.cpan.org/dist/DateTime-TimeZone-TAI/)
     (Eugene van der Pjill) - implements support for TAI as a timezone.
 

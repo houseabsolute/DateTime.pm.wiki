@@ -30,16 +30,16 @@ The old list ...
 -   [DateTime::Format::CLDR](http://search.cpan.org/dist/DateTime-Format-CLDR/)
     (Maroš Kollár) - parse and format CLDR time patterns
 -   [DateTime::Format::Duration](http://search.cpan.org/dist/DateTime-Format-Duration/)
-    (Rick Measham) - format and parse durations with strftime/strptime
+    (Rick Measham and Karen Etheridge) - format and parse durations with strftime/strptime
     style patterns.
 -   [DateTime::Format::Epoch](http://search.cpan.org/dist/DateTime-Format-Epoch/)
-    (Eugene van der Pijll) - translates DateTime objects to and from
+    (Eugene van der Pijll and Alexandr Ciornii) - translates DateTime objects to and from
     "seconds since the epoch", much more comprehensively than
     DateTime.pm itself does.
 -   [DateTime::Format::Excel](http://search.cpan.org/dist/DateTime-Format-Excel/)
-    (Iain Truskett) - parses and formats Excel dates.
+    (Iain Truskett and Achim Bursian) - parses and formats Excel dates.
 -   [DateTime::Format::HTTP](http://search.cpan.org/dist/DateTime-Format-HTTP/)
-    (Iain Truskett) - parses and formats dates uses the HTTP::Date
+    (Iain Truskett and Christiaan Kras) - parses and formats dates uses the HTTP::Date
     module, which can parse a number of common datetime formats.
 -   [DateTime::Format::ICal](http://search.cpan.org/dist/DateTime-Format-ICal/)
     (Dave Rolsky) - parses and formats the iCal datetime and
@@ -49,15 +49,15 @@ The old list ...
 -   [DateTime::Format::Japanese](http://search.cpan.org/dist/DateTime-Format-Japanese/)
     (Daisuke Maki) - parses and formats datetime in Japanese.
 -   [DateTime::Format::Mail](http://search.cpan.org/dist/DateTime-Format-Mail/)
-    (Iain Truskett) - parses and formats RFC 2822 and RFC 822 (the
+    (Iain Truskett and Philippe Bruhat (BooK)) - parses and formats RFC 2822 and RFC 822 (the
     email RFCs) style times.
 -   [DateTime::Format::Natural](http://search.cpan.org/dist/DateTime-Format-Natural/)
     (Steven Schubiger) - parses natural language dates, much like
     [Date::Manip](http://search.cpan.org/dist/Date-Manip/).
 -   [DateTime::Format::Strptime](http://search.cpan.org/dist/DateTime-Format-Strptime/)
-    (Rick Measham) - implements strptime() for the DateTime project.
+    (Rick Measham and Dave Rolsky) - implements strptime() for the DateTime project.
 -   [DateTime::Format::W3CDTF](http://search.cpan.org/dist/DateTime-Format-W3CDTF/)
-    (Kellan Elliot-McCrea) - parses and formats the W3CDTG
+    (Kellan Elliot-McCrea and Gregory Todd Williams) - parses and formats the W3CDTG
     datetime strings.
 -   [DateTime::Format::WindowsFileTime](http://search.cpan.org/dist/DateTime-Format-WindowsFileTime/)
     (Jim Garvin) - parses and formats the "Windows File Time"

@@ -6,7 +6,7 @@ Module authors who want to put a module in the DateTime::\* namespace
 are strongly encouraged to write to the <datetime@perl.org> mailing list
 first. Please do not create a new 2nd tier namespace without first
 seeking approval from the list. Unless specifically noted as open most
-2nd tier namespaces should not be used for new modules. Authors
+2nd tier namespaces should not be used for new modules.
 
 All DateTime authors are encouraged to consult the <datetime@perl.org> mailing list before uploading any modules that start with `DateTime::`.
 
@@ -76,6 +76,8 @@ to format strings. The word "Format" in this namespace should be read as
 a noun, not a verb. In other words, modules in this namespace deal with
 a format, as opposed to doing formatting only.
 
+Modules in this namespace are expected to implement an API that is substantially similar to other format modules, notably methods such as `parse_datetime`, `parse_duration`, `format_datetime`, etc.
+
 This is an open namespace.
 
 ### DateTime::HiRes
@@ -100,8 +102,7 @@ Leap seconds table and utilities.
 
 ### DateTime::Locale
 
-The new implementation of localization support for DateTime.pm that was
-introduced with version '0.14'.
+Provides localization support for DateTime.pm.
 
 ### DateTime::Locale::Catalog
 

@@ -96,8 +96,8 @@ The old list ...
     Muppet Show.
 -   [DateTime::Format::IBeat](http://search.cpan.org/dist/DateTime-Format-IBeat/)
     (Iain Truskett) - parses and formats ".beat" times.
--   [DateTime::Format::Roman](http://search.cpan.org/dist/DateTime-Format-Roman/)
-    (Eugene van der Pijll and Dave Rolsky) - formats dates using the Roman style. What
+-   [DateTime::Format::Roman](https://metacpan.org/release/DateTime-Format-Roman)
+    (Eugene van der Pijll, Dave Rolsky and Jean Forget) - formats dates using the Roman style. What
     have the Romans ever done for us?
 
 ### Formatting/Parsing Framework

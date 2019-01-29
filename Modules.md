@@ -131,7 +131,7 @@ The old list ...
 -   [DateTime::Calendar::Japanese](http://search.cpan.org/dist/DateTime-Calendar-Japanese/)
     (Daisuke Maki) - the Japanese calendar.
 -   [DateTime::Calendar::Julian](http://search.cpan.org/dist/DateTime-Calendar-Julian/)
-    (Eugene van der Pijll) - the Julian calendar.
+    (Eugene van der Pijll and Tom Wyant) - the Julian calendar.
 -   [DateTime::Calendar::Mayan](http://search.cpan.org/dist/DateTime-Calendar-Mayan/)
     (Joshua Hoblitt) - the Mayan Long Count calendar.
 -   [DateTime::Calendar::Pataphysical](http://search.cpan.org/dist/DateTime-Calendar-Pataphysical/)
